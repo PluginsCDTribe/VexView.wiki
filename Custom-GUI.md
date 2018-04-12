@@ -8,3 +8,33 @@ First of all, you need to prepare a texture image. The format of an ordinary GUI
 After painting the texture, you need to upload it to any Bed and record your picture URL. If the network environment is not good, you can use the local picture.
 
 First,open the **plugins\VexView\gui** folder, create a new **yourguiname.yml**
+
+A standard GUI file should be like this:
+
+#URL of image
+
+`gui: '[local]gui.png'`
+
+#GUI X location（Set to -1 to center）
+
+`x: -1`
+
+#GUI Y location（Set to -1 to center）
+
+`y: -1`
+
+#The actual width of the picture
+
+`width: 240`
+
+#The actual height of the picture
+
+`high: 158`
+
+#Picture display width
+
+`xshow: 240`
+
+#Picture display height
+
+`yshow: 158 `
