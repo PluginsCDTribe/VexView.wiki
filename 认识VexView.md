@@ -9,7 +9,9 @@
 `authme: true`
 `#自定义图片内容`
 `image: 'example'`
+
 `#自定义消息内容`
+
 `text: 'text'`
 `#自定义按钮文件`
 `buttons: `
