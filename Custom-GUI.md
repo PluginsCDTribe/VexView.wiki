@@ -41,4 +41,5 @@ A standard GUI file should be like this:
 `yshow: 158 `
 
 ## Test
-Now we set up our GUI in 
+Now we set our GUI in announcement.yml
+`gui: 'youguiname'（Don't add **.yml** suffix）`
