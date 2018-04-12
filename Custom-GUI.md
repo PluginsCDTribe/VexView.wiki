@@ -42,7 +42,8 @@ A standard GUI file should be like this:
 
 ## Test
 Now we set our GUI in announcement.yml
-`gui: 'youguiname'（Don't add **.yml** suffix）`
+
+`gui: 'youguiname'（Don't add .yml suffix）`
 
 Let's join the game!
 
