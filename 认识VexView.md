@@ -1,5 +1,6 @@
-这个插件是如何一步一步构造并让玩家显示出自定义的GUI的呢？
-其实非常简单，我们来看插件的announcement.yml进服公告配置文件
+What is VexView?
+It allows you to open a custom GUI for the player, and you can customize buttons, pictures, text messages, a full server-controlled GUI.
+Let's first take a look at announcement.yml（Join announcement configuration）
 
 选用的gui（新建一个gui请在VexView\gui文件夹内编辑）
 
