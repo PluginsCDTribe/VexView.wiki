@@ -34,8 +34,6 @@ Which GUI file to use (Please edit any gui file in **plugins\VexView\gui**)
 
 `— 'test'`
 
-authme、dalay项先不看，我们看看另外的三项内容，要给玩家打开一个自定义的GUI
-首先就是要想好GUI的样式、GUI里面的内容。
-因此，我们需要一些已经定义好的内容来帮助我们构造一个GUI界面。
-text、image、gui、buttons（文本内容、图片内容、展示界面、按钮组件）正是我们需要定义的东西。
+Through this configuration file, you should understand the full content of a GUI.
+text、image、gui、buttons ,these are the basic elements that make up a GUI
 
