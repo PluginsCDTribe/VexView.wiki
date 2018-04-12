@@ -39,3 +39,6 @@ A standard GUI file should be like this:
 #Picture display height
 
 `yshow: 158 `
+
+## Test
+Now we set up our GUI in 
