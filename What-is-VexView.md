@@ -1,12 +1,14 @@
 ## Getting Start
 What is VexView?
 
+Please forgive me, My English is not very good
+
 It allows you to open a custom GUI for the player, and you can customize buttons, pictures, text messages, a full server-controlled GUI.
 
 ## Join announcement configuration
 Let's first take a look at announcement.yml（Join announcement configuration）
 
-选用的gui（新建一个gui请在VexView\gui文件夹内编辑）
+Which GUI file to use（新建一个gui请在VexView\gui文件夹内编辑）
 
 `gui: 'normal'`
 
