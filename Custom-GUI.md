@@ -43,3 +43,7 @@ A standard GUI file should be like this:
 ## Test
 Now we set our GUI in announcement.yml
 `gui: 'youguiname'（Don't add **.yml** suffix）`
+
+Let's join the game!
+
+![](http://i1.fuimg.com/604599/f92747aca4f2c115s.png)
