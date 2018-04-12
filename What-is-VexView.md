@@ -6,29 +6,29 @@ Please forgive me, My English is not very good
 It allows you to open a custom GUI for the player, and you can customize buttons, pictures, text messages, a full server-controlled GUI.
 
 ## Join announcement configuration
-Let's first take a look at announcement.yml（Join announcement configuration）
+Let's first take a look at announcement.yml (Join announcement configuration)
 
-Which GUI file to use（新建一个gui请在VexView\gui文件夹内编辑）
+Which GUI file to use (Please edit any gui file in **plugins\VexView\gui**)
 
 `gui: 'normal'`
 
-#玩家进服打开Gui延迟（设置为-1取消该功能）
+#GUI open delay on player join the server (Set to -1 to disable Join announcement)
 
 `delay: 60`
 
-#是否开启Authme支持，开启后，玩家登陆后显示GUI
+#Whether to open AuthMe hook ,if true ,the GUI will not be displayed until the player login.
 
 `authme: true`
 
-#自定义图片内容
+#Picture displayed on GUI (Please edit any image file in **plugins\VexView\image**)
 
 `image: 'example'`
 
-#自定义消息内容
+#Custom text message content (Please edit any text file in **plugins\VexView\text**)
 
 `text: 'text'`
 
-#自定义按钮文件
+#Custom button (Please edit any button file in **plugins\VexView\button**)
 
 `buttons:`
 
