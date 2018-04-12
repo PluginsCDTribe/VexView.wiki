@@ -1,8 +1,6 @@
 ## Getting Start
 What is VexView?
 
-Please forgive me, My English is not very good
-
 It allows you to open a custom GUI for the player, and you can customize buttons, pictures, text messages, a full server-controlled GUI.
 
 ## Join announcement configuration
