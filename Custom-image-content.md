@@ -34,7 +34,7 @@ A standard image file should be like this:
 ## Test
 Now we set our image in announcement.yml
 
-`image`
+`image:`
 
 `— 'yourimagename'`
 
