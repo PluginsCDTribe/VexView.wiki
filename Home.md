@@ -1,4 +1,4 @@
-![](\http%3A%2F%2Fi4.fuimg.com%2F604599%2F04600c0c3f90d6be.png)
+![](http%3A%2F%2Fi4.fuimg.com%2F604599%2F04600c0c3f90d6be.png)
 
 Welcome to the VexView wiki!
 
