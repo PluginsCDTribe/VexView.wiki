@@ -34,9 +34,9 @@ A standard image file should be like this:
 ## Test
 Now we set our image in announcement.yml
 
-`image
+`image`
 
-- 'yourimagename'`
+`— 'yourimagename'`
 
 Let's join the game!
 ![](http://i1.fuimg.com/604599/fc0a467e2dad982c.png)
