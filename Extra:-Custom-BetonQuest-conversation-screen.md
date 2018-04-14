@@ -27,3 +27,5 @@ Open your conversation configuration and find the quester item. The name behind 
 We then write in bqconversation.yml:
 
 ![](http://i1.fuimg.com/604599/3ae4fbf4206d8eb2.png)
+
+![](http://i4.fuimg.com/604599/c17ec3c756ad11d2.png)
