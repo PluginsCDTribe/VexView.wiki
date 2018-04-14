@@ -34,3 +34,7 @@ From top to bottom they are:
 Among them, there is an enumeration class in DownloadFailed
 * It includes: GUI, IMAGE, BUTTON, LOGIN_IMAGE, BQ_NPC_IMAGE, SCOREBOARD_IMAGE
 * They are: GUI interface mapping, custom image mapping, custom button mapping, custom login interface, NPC mapping, custom scoreboard
+
+Among them, there is also an enumerated class in PlayerCloseGuiEvent
+* It includes: LOADING, OPENED, LOGIN
+* These are: the loading interface, the interface that has been loaded and displayed for the player, and the custom login interface.
