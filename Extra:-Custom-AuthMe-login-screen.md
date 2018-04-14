@@ -1,1 +1,37 @@
-Custom AuthMe login screen
+If your server use AuthMe, you can use a custom login screen.
+
+You can edit it in login.yml in the plugin configuration folder:
+
+#Whether to use a custom login interface
+
+#Requires AuthMe or other login plugins as frontends
+
+`login: true`
+
+#Custom login screen background image URL
+
+`url: '[local]login.png'`
+
+#The X coordinate of the custom background image display
+
+`x: 0`
+
+#The Y coordinate of the custom background image display
+
+`y: 0`
+
+#The actual width of the background image
+
+`xSize: 694`
+
+#The actual height of the background image
+
+`ySize: 434`
+
+#Display width of background image
+
+`xShow: 694`
+
+#Display height of background image
+
+`yShow: 434`
