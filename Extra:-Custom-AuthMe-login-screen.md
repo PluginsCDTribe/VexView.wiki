@@ -3,7 +3,6 @@ If your server use AuthMe, you can use a custom login screen.
 You can edit it in login.yml in the plugin configuration folder:
 
 ![](http://i4.fuimg.com/604599/40aaa7b188e32992s.png)
-
 #Whether to use a custom login interface
 
 #Requires AuthMe or other login plugins as frontends
