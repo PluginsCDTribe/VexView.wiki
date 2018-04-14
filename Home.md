@@ -12,3 +12,4 @@ Please forgive me, my English is not very good.
 
 **Advanced Tutorial | Index:**
 1. [Commands and local pictures](https://github.com/PluginsCDTribe/VexView/wiki/Commands-and-local-pictures) 
+1. [Button components](https://github.com/PluginsCDTribe/VexView/wiki/Button-components)
