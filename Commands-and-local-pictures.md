@@ -5,3 +5,8 @@ The command to open the GUI is:
 
 * /opengui <player name> <GUI file name> <picture file name> <text file name> <button component... (can be multiple)>
 * Permission: vexview.admin
+
+If you want to reload plugins, you can use: 
+
+* /vexreload - Reload plugin
+* Permission: vexview.admin
