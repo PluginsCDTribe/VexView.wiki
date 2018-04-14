@@ -19,7 +19,7 @@ Please forgive me, my English is not very good.
 
 **Extra:**
 1. [Extra: Custom AuthMe login screen](https://github.com/PluginsCDTribe/VexView/wiki/Extra:-Custom-AuthMe-login-screen)
-1. [Extra: Custom BetonQuest conversation screen]()
+1. [Extra: Custom BetonQuest conversation screen](https://github.com/PluginsCDTribe/VexView/wiki/Extra:-Custom-BetonQuest-conversation-screen)
 
 # 中文
 欢迎来到 VexView wiki!
