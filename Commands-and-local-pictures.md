@@ -1,3 +1,4 @@
+## Commands
 Plugins support the use of commands to open a GUI menu, so you can use this feature to open a custom GUI for the player, depending on how you use it.
 
 The command to open the GUI is:
