@@ -20,3 +20,22 @@ Please forgive me, my English is not very good.
 **Extra:**
 1. [Extra: Custom AuthMe login screen](https://github.com/PluginsCDTribe/VexView/wiki/Extra:-Custom-AuthMe-login-screen)
 1. [Extra: Custom BetonQuest conversation screen]()
+
+## 中文
+欢迎来到 VexView wiki!
+
+**初级教程 | 列表:**
+1. [什么是VexView](https://github.com/PluginsCDTribe/VexView/wiki/What-is-VexView)
+1. [自定义GUI界面](https://github.com/PluginsCDTribe/VexView/wiki/Custom-GUI)
+1. [自定义文本内容](https://github.com/PluginsCDTribe/VexView/wiki/Custom-text-content)
+1. [自定义图片内容](https://github.com/PluginsCDTribe/VexView/wiki/Custom-image-content)
+
+**高级进阶 | 列表:**
+1. [命令与本地图片](https://github.com/PluginsCDTribe/VexView/wiki/Commands-and-local-pictures) 
+1. [按钮组件](https://github.com/PluginsCDTribe/VexView/wiki/Button-components)
+1. [自定义计分板](https://github.com/PluginsCDTribe/VexView/wiki/Custom-scoreboard)
+1. [FlowView滚动公告](https://github.com/PluginsCDTribe/VexView/wiki/FlowView-scrolling-broadcast)
+
+**拓展:**
+1. [拓展: 自定义AuthMe登录界面](https://github.com/PluginsCDTribe/VexView/wiki/Extra:-Custom-AuthMe-login-screen)
+1. [拓展: 自定义BetonQuest对话界面]()
