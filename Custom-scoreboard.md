@@ -1,1 +1,2 @@
-Custom scoreboard
+You can customize scoreboards for players. Scoreboard content is configured in plugin/vexview/scoreboard.yml
+Set `scoreboard` to true, reload the configuration file, and display the custom scoreboard on the client.
