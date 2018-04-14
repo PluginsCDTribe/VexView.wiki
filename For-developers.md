@@ -16,3 +16,5 @@ The corresponding construction method is as follows:
 You can use the openGui() method of the VexViewAPI class to open a GUI for the player.
 
 ![](http://i4.fuimg.com/604599/16c044c15d98d8a7.png)
+
+A total of five methods, you can use any of them according to the actual situation, of which there are three parameters that need the above-mentioned three kinds of objects, the other two is the use of the configuration folder inside the file.
