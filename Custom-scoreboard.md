@@ -30,3 +30,5 @@ Because the scoreboard needs to be updated in real time, the owner can set the s
 `refresh: 10`
 
 Regarding the scoreboard style, the setting method is the same as the previous GUI, picture, etc. (local picture is supported), but it should be noted that the scoreboard is always centered on the right side of the client (same as the original scoreboard).
+
+![](http://i1.fuimg.com/604599/389e1edf5d7ac062.png)
