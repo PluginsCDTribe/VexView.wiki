@@ -14,3 +14,4 @@ Please forgive me, my English is not very good.
 1. [Commands and local pictures](https://github.com/PluginsCDTribe/VexView/wiki/Commands-and-local-pictures) 
 1. [Button components](https://github.com/PluginsCDTribe/VexView/wiki/Button-components)
 1. [Custom scoreboard](https://github.com/PluginsCDTribe/VexView/wiki/Custom-scoreboard)
+1. [FlowView scrolling broadcast](https://github.com/PluginsCDTribe/VexView/wiki/FlowView-scrolling-broadcast)
