@@ -23,3 +23,13 @@ A total of five methods, you can use any of them according to the actual situati
 The plug-in provides five kinds of events for controlling the player's various behaviors.
 
 ![](http://i1.fuimg.com/604599/67d40cc79bf7bb14.png)
+
+From top to bottom they are:
+* BQ conversation option selection event (monitoring player selected option)
+* Button click event (used to listen to player click on custom button)
+* Download failed event (Failed to download the client image)
+* Player closes the menu event (the player triggers after pressing ESC)
+* Custom scoreboard events (called before each refresh scoreboard content)
+Among them, there is an enumeration class in DownloadFailed
+* It includes: GUI, IMAGE, BUTTON, LOGIN_IMAGE, BQ_NPC_IMAGE, SCOREBOARD_IMAGE
+* They are: GUI interface mapping, custom image mapping, custom button mapping, custom login interface, NPC mapping, custom scoreboard
