@@ -23,3 +23,6 @@ To customize an NPC texture, first let the NPC be recognized by the plugin. We f
 Open your conversation configuration and find the quester item. The name behind en is the NPC English name (if you do not add it yourself)
 
 ![](http://i1.fuimg.com/604599/eeebf5bfd8b9fbbb.png)
+
+We then write in bqconversation.yml:
+![](http://i1.fuimg.com/604599/3ae4fbf4206d8eb2.png)
