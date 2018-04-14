@@ -24,3 +24,9 @@ text:
 - '我的烤面筋-面筋哥'
 
 - '&m————————————————————'
+
+Because the scoreboard needs to be updated in real time, the owner can set the scoreboard refresh rate according to the actual situation of the server.
+
+`refresh: 10`
+
+Regarding the scoreboard style, the setting method is the same as the previous GUI, picture, etc. (local picture is supported), but it should be noted that the scoreboard is always centered on the right side of the client (same as the original scoreboard).
