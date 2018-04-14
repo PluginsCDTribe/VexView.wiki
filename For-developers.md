@@ -18,3 +18,8 @@ You can use the openGui() method of the VexViewAPI class to open a GUI for the p
 ![](http://i4.fuimg.com/604599/16c044c15d98d8a7.png)
 
 A total of five methods, you can use any of them according to the actual situation, of which there are three parameters that need the above-mentioned three kinds of objects, the other two is the use of the configuration folder inside the file.
+
+## Event system
+The plug-in provides five kinds of events for controlling the player's various behaviors.
+
+![](http://i1.fuimg.com/604599/67d40cc79bf7bb14.png)
