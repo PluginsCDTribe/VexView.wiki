@@ -21,3 +21,5 @@ Then go back to the VexView configuration file, where you can customize the text
 To customize an NPC texture, first let the NPC be recognized by the plugin. We find  plugins\BetonQuest\default\conversations directory.
 
 Open your conversation configuration and find the quester item. The name behind en is the NPC English name (if you do not add it yourself)
+
+![](http://i1.fuimg.com/604599/eeebf5bfd8b9fbbb.png)
