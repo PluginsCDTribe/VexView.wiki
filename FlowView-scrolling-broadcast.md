@@ -12,7 +12,7 @@ How can send this kind of message to players?
 
 You can use the command directly to send the player a FlowView message:
 
-* /flowview <player> <display position> <text content>
+`/flowview <player> <display position> <text content>`
 
 * Player - Fill in the name of the player that will be sent. You can also use @all to send it to every player.
 * Display Position - This is the position of the message on the screen. This position is calculated as a percentage of the height and can only be entered in an integer from 0 to 100. Like the position in the figure above, it is 5.
