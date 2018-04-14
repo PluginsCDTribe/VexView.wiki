@@ -36,3 +36,5 @@ You can edit it in login.yml in the plugin configuration folder:
 #Display height of background image
 
 `yShow: 434`
+
+In addition to the 1.7.10 version, other versions can use the Enter key to directly confirm the input and log in after entering a good password.
