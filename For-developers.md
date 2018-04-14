@@ -30,6 +30,7 @@ From top to bottom they are:
 * Download failed event (Failed to download the client image)
 * Player closes the menu event (the player triggers after pressing ESC)
 * Custom scoreboard events (called before each refresh scoreboard content)
+
 Among them, there is an enumeration class in DownloadFailed
 * It includes: GUI, IMAGE, BUTTON, LOGIN_IMAGE, BQ_NPC_IMAGE, SCOREBOARD_IMAGE
 * They are: GUI interface mapping, custom image mapping, custom button mapping, custom login interface, NPC mapping, custom scoreboard
