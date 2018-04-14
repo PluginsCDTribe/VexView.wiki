@@ -6,6 +6,7 @@ The style of a button can be this:
 
 ![](http://i4.fuimg.com/604599/76bc945829297734.png)
 
+## Button configuration 
 Regarding the other settings of the button, most of the parameters are the same as the previous custom picture.
 A sample button file is:
 
