@@ -44,7 +44,7 @@ A sample button file is:
 
 `high: 16`
 
-#The command executed after pressing the button can be multiple
+#The command executed after pressing the button can be multiple, you can use %player% variable instead of player name
 
 `commands:`
 
