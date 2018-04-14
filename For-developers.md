@@ -38,3 +38,10 @@ Among them, there is an enumeration class in DownloadFailed
 Among them, there is also an enumerated class in PlayerCloseGuiEvent
 * It includes: LOADING, OPENED, LOGIN
 * These are: the loading interface, the interface that has been loaded and displayed for the player, and the custom login interface.
+
+## Send FlowView scrolling broadcast
+As a developer, it is also very simple to send a FlowView message to the player, just call the static method of the VexViewAPI class:
+
+`sendFlowView(Player player, String text, int y)`
+
+![](http://i4.fuimg.com/604599/4a8954ddabd30fbb.png)
