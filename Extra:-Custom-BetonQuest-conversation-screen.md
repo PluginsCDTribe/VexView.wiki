@@ -36,4 +36,8 @@ How to modify button styles and dialog styles?
 We take into account the large number of conversations and the large number of data reads and writes each time, so we only provide local customizations for the dialog and button styles.
 
 Use "§y" to wrap:
+
 ![](http://i1.fuimg.com/604599/1101706b9e54c96f.png)
+
+Then:
+![](http://i4.fuimg.com/604599/b2297a12d7c9ce72.png)
