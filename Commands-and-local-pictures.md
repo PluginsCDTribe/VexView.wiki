@@ -10,3 +10,6 @@ If you want to reload plugins, you can use:
 
 * /vexreload - Reload plugin
 * Permission: vexview.admin
+
+## Local pictures
+For some players, due to network reasons, there may be problems with the resolution of the image URL. However, we provide a local image loading method. Simply put the image into the MOD to display the local image.
