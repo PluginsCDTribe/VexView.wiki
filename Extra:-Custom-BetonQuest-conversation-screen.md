@@ -15,3 +15,9 @@ Open the plugin/VexView/bqconversation.yml file in the server folder:
 Then in the BetonQuest configuration file, set the `default_conversation_IO` to simple
 
 `default_conversation_IO: simple`
+
+Then go back to the VexView configuration file, where you can customize the texture for each NPC. (In fact, the picture displayed on the left side of the dialog box)
+
+To customize an NPC texture, first let the NPC be recognized by the plugin. We find  plugins\BetonQuest\default\conversations directory.
+
+Open your conversation configuration and find the quester item. The name behind en is the NPC English name (if you do not add it yourself)
