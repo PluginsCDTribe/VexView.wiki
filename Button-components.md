@@ -55,4 +55,5 @@ A sample button file is:
 `close: true`
 
 The x and y coordinates of the button are the same as the contents of the custom picture. The origin is the upper left corner of the GUI interface.
+
 The texture width of the button needs attention. Note that the height of the texture is the button texture you draw, the size of the button, the plugin will clip the 256*256 texture, and finally get the button you draw.
