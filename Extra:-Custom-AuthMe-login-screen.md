@@ -35,3 +35,5 @@ You can edit it in login.yml in the plugin configuration folder:
 #Display height of background image
 
 `yShow: 434`
+
+![](http://i4.fuimg.com/604599/40aaa7b188e32992.png)
