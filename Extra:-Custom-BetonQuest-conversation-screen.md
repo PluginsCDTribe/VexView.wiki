@@ -9,3 +9,7 @@ You can customize the following:
 First of all, make sure your server is installed and successfully loaded with the BetonQuest plug-in.
 
 Open the plugin/VexView/bqconversation.yml file in the server folder:
+
+`gui: true`
+
+Then in the BetonQuest configuration file, set the `default_conversation_IO` to simple
