@@ -13,3 +13,5 @@ Open the plugin/VexView/bqconversation.yml file in the server folder:
 `gui: true`
 
 Then in the BetonQuest configuration file, set the `default_conversation_IO` to simple
+
+`default_conversation_IO: simple`
