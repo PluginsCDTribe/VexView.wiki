@@ -31,7 +31,7 @@ Please forgive me, my English is not very good.
 1. [什么是VexView](https://github.com/PluginsCDTribe/VexView/wiki/%E8%AE%A4%E8%AF%86VexView%E6%8F%92%E4%BB%B6)
 1. [自定义GUI界面](https://github.com/PluginsCDTribe/VexView/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89GUI%E7%95%8C%E9%9D%A2)
 1. [自定义文本内容](https://github.com/PluginsCDTribe/VexView/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89GUI%E6%96%87%E6%9C%AC%E5%86%85%E5%AE%B9)
-1. [自定义图片内容](https://github.com/PluginsCDTribe/VexView/wiki/Custom-image-content)
+1. [自定义图片内容](https://github.com/PluginsCDTribe/VexView/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E5%9B%BE%E7%89%87%E5%86%85%E5%AE%B9)
 
 **高级进阶 | 列表:**
 1. [命令与本地图片](https://github.com/PluginsCDTribe/VexView/wiki/Commands-and-local-pictures) 
