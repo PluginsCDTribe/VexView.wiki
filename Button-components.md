@@ -20,7 +20,7 @@ A sample button file is:
 
 `name: 'confirm'`
 
-#URL mapping for button map
+#URL mapping for button image
 
 `url: '[local]button.png'`
 
