@@ -42,4 +42,10 @@ Please forgive me, my English is not very good.
 
 **拓展:**
 1. [拓展: 自定义AuthMe登录界面](https://github.com/PluginsCDTribe/VexView/wiki/%E6%8B%93%E5%B1%95:%E8%87%AA%E5%AE%9A%E4%B9%89%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2)
-1. [拓展: 自定义BetonQuest对话界面]()
+1. [拓展: 自定义BetonQuest对话界面](https://github.com/PluginsCDTribe/VexView/wiki/%E6%8B%93%E5%B1%95:%E4%BD%BF%E7%94%A8BQ%E4%BB%BB%E5%8A%A1%E5%AF%B9%E8%AF%9D%E6%A1%86)
+
+**开发者使用教程:**
+1. [VexGui、VexImage与VexButton]()
+1. [为玩家打开GUI]()
+1. [事件系统]()
+1. [使用FlowView滚动公告]()
