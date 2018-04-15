@@ -36,11 +36,11 @@ A sample button file is:
 
 `y: 140`
 
-#Button map width and button width
+#Button image width and button width
 
 `width: 68`
 
-#Button map height and button height
+#Button image height and button height
 
 `high: 16`
 
