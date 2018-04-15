@@ -35,7 +35,7 @@ Please forgive me, my English is not very good.
 
 **高级进阶 | 列表:**
 1. [命令与本地图片](https://github.com/PluginsCDTribe/VexView/wiki/%E5%91%BD%E4%BB%A4%E4%B8%8E%E6%9C%AC%E5%9C%B0%E5%9B%BE%E7%89%87) 
-1. [按钮组件](https://github.com/PluginsCDTribe/VexView/wiki/Button-components)
+1. [按钮组件](https://github.com/PluginsCDTribe/VexView/wiki/%E6%8C%89%E9%92%AE%E7%BB%84%E4%BB%B6)
 1. [自定义计分板](https://github.com/PluginsCDTribe/VexView/wiki/Custom-scoreboard)
 1. [FlowView滚动公告](https://github.com/PluginsCDTribe/VexView/wiki/FlowView-scrolling-broadcast)
 
