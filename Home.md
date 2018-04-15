@@ -29,7 +29,7 @@ Please forgive me, my English is not very good.
 
 **初级教程 | 列表:**
 1. [什么是VexView](https://github.com/PluginsCDTribe/VexView/wiki/%E8%AE%A4%E8%AF%86VexView%E6%8F%92%E4%BB%B6)
-1. [自定义GUI界面](https://github.com/PluginsCDTribe/VexView/wiki/Custom-GUI)
+1. [自定义GUI界面](https://github.com/PluginsCDTribe/VexView/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89GUI%E7%95%8C%E9%9D%A2)
 1. [自定义文本内容](https://github.com/PluginsCDTribe/VexView/wiki/Custom-text-content)
 1. [自定义图片内容](https://github.com/PluginsCDTribe/VexView/wiki/Custom-image-content)
 
