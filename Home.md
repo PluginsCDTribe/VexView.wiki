@@ -41,5 +41,5 @@ Please forgive me, my English is not very good.
 1. [FlowView滚动公告](https://github.com/PluginsCDTribe/VexView/wiki/%E5%8F%91%E9%80%81FlowView%E6%B6%88%E6%81%AF)
 
 **拓展:**
-1. [拓展: 自定义AuthMe登录界面](https://github.com/PluginsCDTribe/VexView/wiki/Extra:-Custom-AuthMe-login-screen)
+1. [拓展: 自定义AuthMe登录界面](https://github.com/PluginsCDTribe/VexView/wiki/%E6%8B%93%E5%B1%95:%E8%87%AA%E5%AE%9A%E4%B9%89%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2)
 1. [拓展: 自定义BetonQuest对话界面]()
