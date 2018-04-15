@@ -65,7 +65,9 @@ bq.png为对话框样式，bq_button.png为按钮样式（注意：修改贴图�
 如果NPC消息需要在自定义对话框中换行，可以使用** "§y" **进行换行，修改NPC的对话即可，像这样：
 
 `text:`
+
 `      en: 'Welcome back! How is it going with that wood?'`
+
 `      cn: "欢迎回来%player%，§y§a木头砍得怎么样了？"`
 
 该代码会导致颜色被重置，请服主自行调整。
