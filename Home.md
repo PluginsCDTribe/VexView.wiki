@@ -45,7 +45,7 @@ Please forgive me, my English is not very good.
 1. [拓展: 自定义BetonQuest对话界面](https://github.com/PluginsCDTribe/VexView/wiki/%E6%8B%93%E5%B1%95:%E4%BD%BF%E7%94%A8BQ%E4%BB%BB%E5%8A%A1%E5%AF%B9%E8%AF%9D%E6%A1%86)
 
 **开发者使用教程:**
-1. [VexGui、VexImage与VexButton](https://github.com/PluginsCDTribe/VexView/wiki/VexGui%E3%80%81VexImage%E4%B8%8EVexButton)
+1. [使用VexGui](https://github.com/PluginsCDTribe/VexView/wiki/%E4%BD%BF%E7%94%A8VexGui)
 1. [为玩家打开GUI](https://github.com/PluginsCDTribe/VexView/wiki/%E4%B8%BA%E7%8E%A9%E5%AE%B6%E6%89%93%E5%BC%80GUI)
 1. [事件系统](https://github.com/PluginsCDTribe/VexView/wiki/%E4%BA%8B%E4%BB%B6%E7%B3%BB%E7%BB%9F)
 1. [使用FlowView滚动公告](https://github.com/PluginsCDTribe/VexView/wiki/%E4%BD%BF%E7%94%A8FlowView%E6%BB%9A%E5%8A%A8%E5%85%AC%E5%91%8A)
