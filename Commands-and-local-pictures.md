@@ -3,7 +3,7 @@ Plugins support the use of commands to open a GUI menu, so you can use this feat
 
 The command to open the GUI is:
 
-* /opengui <player name> <GUI file name> <picture file name> <text file name> <button component... (can be multiple)>
+* /opengui <player name> <GUI file name>
 * Permission: vexview.admin
 
 If you want to reload plugins, you can use: 
