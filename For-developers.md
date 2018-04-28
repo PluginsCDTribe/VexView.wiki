@@ -1,23 +1,26 @@
-## VexGui, VexImage and VexButton
-To use VexView to display a custom GUI interface, you need to use these classes: VexGui, VexImage, and VexButton
-
-They correspond to GUI objects, custom picture objects, button objects, respectively.
+## VexGui
+To use VexView to display a custom GUI, you need to use the VexGui object.
 
 The corresponding construction method is as follows:
 
-![](http://i4.fuimg.com/604599/e5d41751f0c73be9.png)
+This object contains the following attributes:
 
-![](http://i4.fuimg.com/604599/4a8c4ae275e2ab98.png)
+`url` picture URL
+`x` coordinate of the x texture display
+`y` coordinates of the y texture display
+`w` The actual width of the texture
+`h` The actual height of the texture
+`xs` Texture display width (can be used for scaling)
+`ys` Texture display height (can be used for zooming)
+`lvc` Components contained in the GUI (VexComponents)
 
-![](http://i4.fuimg.com/604599/8f9c8e99c1b6bca3.png)
+"Components" include: buttons, text content, pictures, The components will be described later.
+
+You can add components to a VexGui object using the `addComponent()` method.
 
 ## Open the GUI for the player
 
-You can use the openGui() method of the VexViewAPI class to open a GUI for the player.
-
-![](http://i4.fuimg.com/604599/16c044c15d98d8a7.png)
-
-A total of five methods, you can use any of them according to the actual situation, of which there are three parameters that need the above-mentioned three kinds of objects, the other two is the use of the configuration folder inside the file.
+You can use the `openGui()` static method of the VexViewAPI class to open a GUI for the player.
 
 ## Event system
 The plug-in provides five kinds of events for controlling the player's various behaviors.
