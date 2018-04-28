@@ -46,6 +46,21 @@
 
 `yshow: 158 `
 
+#设置该GUI包含的图片
+
+`image: `
+
+`- example`
+
+#该GUI中包含的文本内容
+
+`text: 'text'`
+
+#该GUI中包含的按钮
+`buttons: `
+
+`- 'test'`
+
 ## 最后的配置
 现在就可以开始填写这个GUI的相关参数了。
 
