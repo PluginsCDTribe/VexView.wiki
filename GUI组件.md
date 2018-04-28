@@ -1,0 +1,4 @@
+## VexComponents组件
+VexText、VexImage、VexButton类都继承于VexComponents类，他们都属于GUI组件
+
+一个GUI可以含有多个组件，凭借这这些组件的组合，一个更加完美的GUI就出来了
