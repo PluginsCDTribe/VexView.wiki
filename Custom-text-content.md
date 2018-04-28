@@ -17,7 +17,7 @@ text:
 — '这只是一个GUI样式的一种，你可以使用自定义的GUI样式'
 
 ## Test
-Now we set our text in announcement.yml
+Now we set our text in guifilename.yml
 
 `text: 'yourtextname'`
 
