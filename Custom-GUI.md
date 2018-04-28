@@ -40,6 +40,22 @@ A standard GUI file should be like this:
 
 `yshow: 158 `
 
+#Picture contained in the GUI
+
+`image:`
+
+`- example`
+
+#Text contained in the GUI
+
+`text: 'text'`
+
+#Buttons contained in the GUI 
+
+`buttons:`
+
+`- 'test'`
+
 ## Test
 Now we set our GUI in announcement.yml
 
