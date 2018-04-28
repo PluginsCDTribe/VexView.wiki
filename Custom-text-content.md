@@ -4,17 +4,25 @@ First, open the plugins\VexView\text folder, create a new yourtextname.yml
 
 A standard text file should be like this:
 
-text:
+#GUI X location (Set to -1 to center)
 
-— '这是自定义的消息文本'
+`x: 0`
 
-— '&a谁说不能彩色字体的'
+#GUI Y location (Set to -1 to center)
 
-— '这个GUI可以自定义图片与文本'
+`y:0`
 
-— '在announce.yml中编辑'
+`text:`
 
-— '这只是一个GUI样式的一种，你可以使用自定义的GUI样式'
+`- '这是自定义的消息文本'`
+
+`- '&a谁说不能彩色字体的'`
+
+`- '这个GUI可以自定义图片与文本'`
+
+`- '在announce.yml中编辑'`
+
+`- '这只是一个GUI样式的一种，你可以使用自定义的GUI样式'`
 
 ## Test
 Now we set our text in guifilename.yml
