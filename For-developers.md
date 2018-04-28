@@ -6,12 +6,19 @@ The corresponding construction method is as follows:
 This object contains the following attributes:
 
 `url` picture URL
+
 `x` coordinate of the x texture display
+
 `y` coordinates of the y texture display
+
 `w` The actual width of the texture
+
 `h` The actual height of the texture
+
 `xs` Texture display width (can be used for scaling)
+
 `ys` Texture display height (can be used for zooming)
+
 `lvc` Components contained in the GUI (VexComponents)
 
 "Components" include: buttons, text content, pictures, The components will be described later.
