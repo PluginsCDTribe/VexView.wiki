@@ -18,20 +18,6 @@ Which GUI file to use (Please edit any gui file in **plugins\VexView\gui**)
 
 `authme: true`
 
-#Picture displayed on GUI (Please edit any image file in **plugins\VexView\image**)
-
-`image: 'example'`
-
-#Custom text message content (Please edit any text file in **plugins\VexView\text**)
-
-`text: 'text'`
-
-#Custom button (Please edit any button file in **plugins\VexView\button**)
-
-`buttons:`
-
-`— 'test'`
-
 Through this configuration file, you should understand the full content of a GUI.
 text、image、gui、buttons ,these are the basic elements that make up a GUI
 
