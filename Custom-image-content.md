@@ -32,7 +32,7 @@ A standard image file should be like this:
 `yshow: 50`
 
 ## Test
-Now we set our image in announcement.yml
+Now we set our image in guifilename.yml
 
 `image:`
 
