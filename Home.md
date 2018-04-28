@@ -46,6 +46,7 @@ Please forgive me, my English is not very good.
 
 **开发者使用教程:**
 1. [使用VexGui](https://github.com/PluginsCDTribe/VexView/wiki/%E4%BD%BF%E7%94%A8VexGui)
+1. [GUI组件]（https://github.com/PluginsCDTribe/VexView/wiki/GUI%E7%BB%84%E4%BB%B6）
 1. [为玩家打开GUI](https://github.com/PluginsCDTribe/VexView/wiki/%E4%B8%BA%E7%8E%A9%E5%AE%B6%E6%89%93%E5%BC%80GUI)
 1. [事件系统](https://github.com/PluginsCDTribe/VexView/wiki/%E4%BA%8B%E4%BB%B6%E7%B3%BB%E7%BB%9F)
 1. [使用FlowView滚动公告](https://github.com/PluginsCDTribe/VexView/wiki/%E4%BD%BF%E7%94%A8FlowView%E6%BB%9A%E5%8A%A8%E5%85%AC%E5%91%8A)
