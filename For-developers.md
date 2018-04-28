@@ -35,18 +35,18 @@ The plug-in provides five kinds of events for controlling the player's various b
 ![](http://i1.fuimg.com/604599/67d40cc79bf7bb14.png)
 
 From top to bottom they are:
-* BQ conversation option selection event (monitoring player selected option)
-* Button click event (used to listen to player click on custom button)
-* Download failed event (Failed to download the client image)
-* Player closes the menu event (the player triggers after pressing ESC)
-* Custom scoreboard events (called before each refresh scoreboard content)
+* BQConversationOptionSelectionEvent (monitoring player selected option)
+* ButtonclickEvent (used to listen to player click on custom button)
+* DownloadFailedEvent (Failed to download the client image)
+* PlayerClosesMenuEvent (the player triggers after pressing ESC)
+* CustomScoreboardEvent (called before each refresh scoreboard content)
 
 Among them, there is an enumeration class in DownloadFailed
-* It includes: GUI, IMAGE, BUTTON, LOGIN_IMAGE, BQ_NPC_IMAGE, SCOREBOARD_IMAGE
+* It includes: `GUI, IMAGE, BUTTON, LOGIN_IMAGE, BQ_NPC_IMAGE, SCOREBOARD_IMAGE`
 * They are: GUI interface mapping, custom image mapping, custom button mapping, custom login interface, NPC mapping, custom scoreboard
 
 Among them, there is also an enumerated class in PlayerCloseGuiEvent
-* It includes: LOADING, OPENED, LOGIN
+* It includes: `LOADING, OPENED, LOGIN`
 * These are: the loading interface, the interface that has been loaded and displayed for the player, and the custom login interface.
 
 ## Send FlowView scrolling broadcast
