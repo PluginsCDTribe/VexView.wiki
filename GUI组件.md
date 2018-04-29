@@ -13,3 +13,10 @@ VexText、VexImage、VexButton、VexTextField类都继承于VexComponents类，�
 你可以在创建VexButton对象时，将ButtonFunction接口的run方法实现，方法体即为按钮被按下后需要执行的功能。
 
 特别注意按钮的ID，千万不能重复！
+
+## 文本框组件
+文本框组件可以让玩家输入文本内容，如果玩家打开了一个GUI并且包含了文本框，你随时都可以获取他输入的内容：
+
+VexViewAPI.getTextField(Player player);
+
+使用此方法后，你需要监听TextFieldGetEvent事件来获取玩家输入的内容。
