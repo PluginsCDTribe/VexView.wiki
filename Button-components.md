@@ -54,6 +54,12 @@ A sample button file is:
 
 `close: true`
 
+#You can use it to open another GUI interface
+
+#Set to "-" to disable this function
+
+`To: '-'`
+
 ## Test
 The x and y coordinates of the button are the same as the contents of the custom picture. The origin is the upper left corner of the GUI interface.
 
