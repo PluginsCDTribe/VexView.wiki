@@ -1,10 +1,10 @@
 ## Button
 Plugins now support button components. You can add one or more button components to a GUI interface.
-First of all, the buttons also need textures. However, there is a small requirement for the button textures. You need to draw the buttons in two states in a 256*256 png image. 
-Both types of buttons must be placed side by side and must be drawn from the top left corner of the entire texture!
+First of all, the buttons also need textures. However, there is a small requirement for the button textures. You need to prepare two button textures(the same size)
+
 The style of a button can be this:
 
-![](http://i4.fuimg.com/604599/76bc945829297734.png)
+texture A:![](http://i4.fuimg.com/604599/93b2d61288f51023.png) texture B:![](http://i4.fuimg.com/604599/6be506777cc39de6.png)
 
 ## Button configuration 
 Regarding the other settings of the button, most of the parameters are the same as the previous custom picture.
@@ -23,6 +23,10 @@ A sample button file is:
 #URL
 
 `url: '[local]button.png'`
+
+#URL2
+
+`url: '[local]button_.png'`
 
 #Button to display the x-axis coordinates
 
@@ -63,6 +67,6 @@ A sample button file is:
 ## Test
 The x and y coordinates of the button are the same as the contents of the custom picture. The origin is the upper left corner of the GUI interface.
 
-The texture width of the button needs attention. Note that the height of the texture is the button texture you draw, the size of the button, the plugin will clip the 256*256 texture, and finally get the button you draw.
+The texture width and height of the button will automatically scale your button texture.
 
 ![](http://i4.fuimg.com/604599/3a9f951746409883.png)
