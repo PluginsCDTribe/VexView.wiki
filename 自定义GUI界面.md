@@ -54,9 +54,12 @@
 
 #该GUI中包含的文本内容
 
-`text: 'text'`
+`text: `
+
+`- 'text'`
 
 #该GUI中包含的按钮
+
 `buttons: `
 
 `- 'test'`
