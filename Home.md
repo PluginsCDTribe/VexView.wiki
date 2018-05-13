@@ -39,6 +39,7 @@ Please forgive me, my English is not very good.
 1. [让按钮更强大](https://github.com/PluginsCDTribe/VexView/wiki/%E8%AE%A9%E6%8C%89%E9%92%AE%E6%9B%B4%E5%BC%BA%E5%A4%A7)
 1. [自定义计分板](https://github.com/PluginsCDTribe/VexView/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%AE%A1%E5%88%86%E6%9D%BF)
 1. [FlowView滚动公告](https://github.com/PluginsCDTribe/VexView/wiki/%E5%8F%91%E9%80%81FlowView%E6%B6%88%E6%81%AF)
+1. [自定义背包侧边栏](https://github.com/PluginsCDTribe/VexView/wiki/%E8%87%AA%E5%AE%9A%E4%B9%89%E8%83%8C%E5%8C%85%E4%BE%A7%E8%BE%B9%E6%A0%8F)
 
 **拓展:**
 1. [拓展: 自定义AuthMe登录界面](https://github.com/PluginsCDTribe/VexView/wiki/%E6%8B%93%E5%B1%95:%E8%87%AA%E5%AE%9A%E4%B9%89%E7%99%BB%E5%BD%95%E7%95%8C%E9%9D%A2)
