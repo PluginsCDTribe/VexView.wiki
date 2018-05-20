@@ -17,6 +17,7 @@ Please forgive me, my English is not very good.
 1. [Button components](https://github.com/PluginsCDTribe/VexView/wiki/Button-components)
 1. [Custom scoreboard](https://github.com/PluginsCDTribe/VexView/wiki/Custom-scoreboard)
 1. [FlowView scrolling broadcast](https://github.com/PluginsCDTribe/VexView/wiki/FlowView-scrolling-broadcast)
+1. [Custom backpack sidebar](https://github.com/PluginsCDTribe/VexView/wiki/Custom-backpack-sidebar)
 
 **Extra:**
 1. [Extra: Custom AuthMe login screen](https://github.com/PluginsCDTribe/VexView/wiki/Extra:-Custom-AuthMe-login-screen)
