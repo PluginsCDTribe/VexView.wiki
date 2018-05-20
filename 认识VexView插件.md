@@ -7,9 +7,9 @@
 
 `gui: 'normal'`
 
-#玩家进服打开Gui延迟（设置为-1取消该功能）
+#是否启用此功能
 
-`delay: 60`
+`enable: true`
 
 #是否开启Authme支持，开启后，玩家登陆后显示GUI
 
