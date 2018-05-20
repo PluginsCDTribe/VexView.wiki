@@ -11,11 +11,11 @@ Height and width can be customized, texture support network image and local imag
 ## Sidebar content
 Edited under the page, a block represents a page, the format is roughly like this (the name of the block is arbitrary)
 
-Page:
+`Page:`
 
-a:
+`a:`
 
-# Text Information / Image Information
+`#Text Information / Image Information`
 
 `Text:`
 
