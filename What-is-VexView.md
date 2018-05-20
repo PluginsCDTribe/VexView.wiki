@@ -10,9 +10,9 @@ Which GUI file to use (Please edit any gui file in **plugins\VexView\gui**)
 
 `gui: 'normal'`
 
-#GUI open delay on player join the server (Set to -1 to disable Join announcement)
+#Whether to enable this function
 
-`delay: 60`
+`enable: true`
 
 #Whether to open AuthMe hook ,if true ,the GUI will not be displayed until the player login.
 
