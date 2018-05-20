@@ -10,7 +10,7 @@ The specific configuration file (verification.yml) is as follows:
 
 Version_kick: true
 
-#If the player does not install MOD, the same reason
+#If the player does not install MOD
 
 No_mod_kick: true
 
