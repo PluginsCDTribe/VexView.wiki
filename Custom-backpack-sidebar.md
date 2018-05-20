@@ -17,13 +17,13 @@ a:
 
 # Text Information / Image Information
 
-Text:
+`Text:`
 
-- 'text'
+`- 'text'`
 
-Image:
+`Image:`
 
-- 'example'
+`- 'example'`
 
 The image and text contents are all filled with the file names of the corresponding folder contents (without the .yml suffix)
 
