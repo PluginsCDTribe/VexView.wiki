@@ -11,9 +11,9 @@ The text content of the scoreboard is set under `text`:
 
 #Each file represents a page
 
-text:
+`text:`
 
-- 'text'
+`- 'text'`
 
 Because the scoreboard needs to be updated in real time, the owner can set the scoreboard refresh rate according to the actual situation of the server.
 
