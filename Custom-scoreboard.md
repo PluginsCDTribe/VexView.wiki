@@ -7,23 +7,13 @@ After you turn on the custom scoreboard, note that the custom scoreboard will ov
 
 The text content of the scoreboard is set under `text`:
 
+#Content contained in the scoreboard, please fill in the file name in the folder text
+
+#Each file represents a page
+
 text:
 
-- 'Minecraft*时光之海'
-
-- '&m————————————————————'
-
-- '你好，玩家&5%player_name%'
-
-- '当前世界: &a%player_world%'
-
-- '女装次数: &6999'
-
-- '——>今日推荐歌曲<——'
-
-- '我的烤面筋-面筋哥'
-
-- '&m————————————————————'
+- 'text'
 
 Because the scoreboard needs to be updated in real time, the owner can set the scoreboard refresh rate according to the actual situation of the server.
 
