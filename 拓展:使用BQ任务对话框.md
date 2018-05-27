@@ -16,9 +16,9 @@
 
 将gui项设置为true。
 
-然后在BQ的配置文件中，将default_conversation_IO项，修改为simple（必须 | 考虑到多方面原因，没有使用接口）
+然后在BQ的配置文件中，将default_conversation_IO项，修改为vexshow
 
-`default_conversation_IO: simple`
+`default_conversation_IO: vexshow`
 ## NPC立绘设置
 
 然后回到VexView的配置文件中，在这里，你可以自定义每一个NPC的立绘图。（其实就是在对话框左端展示的图片）
