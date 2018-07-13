@@ -3,7 +3,7 @@
 那么这一套工具有什么用呢？你是否曾经有想法，想让玩家客户端游戏界面显示更多的东西，就像计分板、聊天框之类的，玩家在游戏中依然可以显示，并且随时都可以查看相关信息，而这一套工具，就是为了实现它！
 
 ## VexImageShow 与 VexTextShow
-VexImageShow 与 VexTextShow 是目前该包下提供的两个HUD内容，它们分别用于显示图片、文本内容。
+VexImageShow 与 VexTextShow 是目前该包下提供的两个HUD内容，它们分别用于显示图片、文本内容。(继承自VexShow)
 
 它们均继承自VexShow，该对象必须拥有一个id，并且同按钮一样不能重复。
 
