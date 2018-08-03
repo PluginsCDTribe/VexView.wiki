@@ -1,4 +1,4 @@
-Obtain authorization
+## Obtain authorization
 Before you start everything, please get the authorization. After completing the plugin purchase, please fill in vexview.yml, such as:
 
 #Please fill in your SpigotMC account below
