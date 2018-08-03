@@ -1,3 +1,14 @@
+Obtain authorization
+Before you start everything, please get the authorization. After completing the plugin purchase, please fill in vexview.yml, such as:
+
+#Please fill in your SpigotMC account below
+
+User: 'LK520'
+
+#serial number
+
+Code: 'ASDHJA-DJSAD8-DSJAK2-00SHDJ'
+
 ## Getting Start
 What is VexView?
 
