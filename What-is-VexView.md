@@ -3,11 +3,11 @@ Before you start everything, please get the authorization. After completing the 
 
 #Please fill in your SpigotMC account below
 
-User: 'LK520'
+`User: 'LK520'`
 
 #serial number
 
-Code: 'ASDHJA-DJSAD8-DSJAK2-00SHDJ'
+`Code: 'ASDHJA-DJSAD8-DSJAK2-00SHDJ'`
 
 ## Getting Start
 What is VexView?
