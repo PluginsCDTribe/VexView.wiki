@@ -11,6 +11,7 @@ autoconnect {
 
 ## 自定义客户端标题
 像上面一样，打开`vexview.cfg`文件，找到`client`项，直接在下面`Title`后面写上想要自定义的标题即可：
+
 client {
 
     S:Title=卢本伟牛逼
