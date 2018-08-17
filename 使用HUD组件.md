@@ -18,6 +18,12 @@ VexViewAPI.sendHUD(Player player, VexShow v);
 
 一次只能发送一个VexShow对象，但是客户端可以同时存在多个VexShow内容。
 
+在1.7.7版本，新增了一个以相对布局为坐标的新方法
+
+VexViewAPI.sendHUD(Player player, VexShow v, double x,double y);
+
+这些坐标只能大于0而小于1，因为他们是以屏幕百分比为坐标。
+
 ## 为客户端移除HUD组件
 如果你希望移除玩家客户端HUD组件，你可以使用这个方法：
 
