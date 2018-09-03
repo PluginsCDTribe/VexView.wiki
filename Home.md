@@ -19,6 +19,7 @@ Please forgive me, my English is not very good.
 1. [FlowView scrolling broadcast](https://github.com/PluginsCDTribe/VexView/wiki/FlowView-scrolling-broadcast)
 1. [Custom backpack sidebar](https://github.com/PluginsCDTribe/VexView/wiki/Custom-backpack-sidebar)
 1. [Use HoverText](https://github.com/PluginsCDTribe/VexView/wiki/Use-Hover-Text)
+1. [Send HUD](https://github.com/PluginsCDTribe/VexView/wiki/Send-HUD)
 
 **Extra:**
 1. [Extra: Custom AuthMe login screen](https://github.com/PluginsCDTribe/VexView/wiki/Extra:-Custom-AuthMe-login-screen)
