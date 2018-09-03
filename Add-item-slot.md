@@ -4,30 +4,30 @@ In version 1.8, I add the in join items function. Now (1.8.5) works perfectly an
 
 We create a new configuration file "apple.yml" in the slots folder. The configuration file for an item slot should look like this:
 
-# Item slot X coordinate
+#Item slot X coordinate
 
 `x: 0`
 
-# Item slot Y coordinate
+#Item slot Y coordinate
 
 `y: 0`
 
 `Item:`
 
-# Item Name
+#Item Name
 
 `Name: 'Info menu'`
 
-# Item type (note, you can't use ID’s only Materials name,
+#Item type (note, you can't use ID’s only Materials name,
 List of Materials: https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
 
 `Material: IRON_SWORD`
 
-# number of items
+#number of items
 
 `Amount: 1`
 
-# Durability / Sub ID
+#Durability / Sub ID
 
 `Durability: 50`
 
