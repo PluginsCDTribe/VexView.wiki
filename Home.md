@@ -11,6 +11,7 @@ Please forgive me, my English is not very good.
 1. [Custom text content](https://github.com/PluginsCDTribe/VexView/wiki/Custom-text-content)
 1. [Custom image content](https://github.com/PluginsCDTribe/VexView/wiki/Custom-image-content)
 1. [Client verification](https://github.com/PluginsCDTribe/VexView/wiki/Client-verification)
+1. [Custom Solt](https://github.com/PluginsCDTribe/VexView/wiki/Add-item-slot)
 
 **Advanced Tutorial | Index:**
 1. [Commands and local pictures](https://github.com/PluginsCDTribe/VexView/wiki/Commands-and-local-pictures) 
