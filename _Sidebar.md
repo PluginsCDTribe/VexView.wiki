@@ -2,4 +2,6 @@
 
 If you have any other questions, welcome to our [Discord](https://discord.gg/DDCStf6)
 
-Thanks to the translators:☁ Danniel ☁（English/Spanish）
+Thanks to the translators:
+☁ Danniel ☁
+（English/Spanish）
